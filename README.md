@@ -83,34 +83,51 @@
 - Automated testing using Python scripts  
 
 ---
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/images/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset=".github/images/snake.svg" />
+  <img src=".github/images/snake.svg" width="100%" alt="" />
+</picture>
 
-## 📊 GitHub Analytics
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/images/pacman-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset=".github/images/pacman.svg" />
+  <img src=".github/images/pacman.svg" width="100%" alt="" />
+</picture>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Vedansh-Harish-Ail&show_icons=true&theme=tokyonight" height="160"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Vedansh-Harish-Ail&theme=tokyonight" height="160"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/images/breakout-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset=".github/images/breakout.svg" />
+  <img src=".github/images/breakout.svg" width="100%" alt="" />
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/images/galaga-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset=".github/images/galaga.svg" />
+  <img src=".github/images/galaga.svg" width="100%" alt="" />
+</picture>
 
-## 📈 Most Used Languages
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/images/puzzle-bobble-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset=".github/images/puzzle-bobble.svg" />
+  <img src=".github/images/puzzle-bobble.svg" width="100%" alt="" />
+</picture>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vedansh-Harish-Ail&layout=compact&theme=tokyonight"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/images/bomberman-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset=".github/images/bomberman.svg" />
+  <img src=".github/images/bomberman.svg" width="100%" alt="" />
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/images/minesweeper-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset=".github/images/minesweeper.svg" />
+  <img src=".github/images/minesweeper.svg" width="100%" alt="" />
+</picture>
 
-## 🏆 GitHub Achievements
+</div>
 
-<p align="center">
-  <img src="https://github-profile-trophy/?username=Vedansh-Harish-Ail&theme=flat&no-frame=true&margin-w=10" />
-</p>
 
----
-
-## 📊 Contribution Graph
-![Graph](https://github-readme-activity-graph.vercel.app/graph?username=Vedansh-Harish-Ail&theme=tokyo-night)
 
 ---
 
