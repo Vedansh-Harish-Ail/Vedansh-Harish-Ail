@@ -132,11 +132,14 @@
 
 ## 🎮 Contribution Arcade
 
+
+## 🎮 Contribution Arcade
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/images/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/images/snake.svg" />
-    <img src=".github/images/snake.svg" width="100%" alt="GitHub contribution snake animation" loading="lazy" />
+    <img src=".github/images/snake.svg" width="100%" alt="GitHub contribution snake animation" />
   </picture>
 </p>
 
@@ -144,7 +147,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/images/pacman-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/images/pacman.svg" />
-    <img src=".github/images/pacman.svg" width="100%" alt="Pacman contribution animation" loading="lazy" />
+    <img src=".github/images/pacman.svg" width="100%" alt="Pacman contribution animation" />
   </picture>
 </p>
 
@@ -152,7 +155,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/images/breakout-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/images/breakout.svg" />
-    <img src=".github/images/breakout.svg" width="100%" alt="Breakout contribution animation" loading="lazy" />
+    <img src=".github/images/breakout.svg" width="100%" alt="Breakout contribution animation" />
   </picture>
 </p>
 
@@ -160,7 +163,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/images/galaga-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/images/galaga.svg" />
-    <img src=".github/images/galaga.svg" width="100%" alt="Galaga contribution animation" loading="lazy" />
+    <img src=".github/images/galaga.svg" width="100%" alt="Galaga contribution animation" />
   </picture>
 </p>
 
@@ -168,7 +171,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/images/puzzle-bobble-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/images/puzzle-bobble.svg" />
-    <img src=".github/images/puzzle-bobble.svg" width="100%" alt="Puzzle Bobble contribution animation" loading="lazy" />
+    <img src=".github/images/puzzle-bobble.svg" width="100%" alt="Puzzle Bobble contribution animation" />
   </picture>
 </p>
 
@@ -176,7 +179,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/images/bomberman-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/images/bomberman.svg" />
-    <img src=".github/images/bomberman.svg" width="100%" alt="Bomberman contribution animation" loading="lazy" />
+    <img src=".github/images/bomberman.svg" width="100%" alt="Bomberman contribution animation" />
   </picture>
 </p>
 
@@ -184,7 +187,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/images/minesweeper-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset=".github/images/minesweeper.svg" />
-    <img src=".github/images/minesweeper.svg" width="100%" alt="Minesweeper contribution animation" loading="lazy" />
+    <img src=".github/images/minesweeper.svg" width="100%" alt="Minesweeper contribution animation" />
   </picture>
 </p>
 
